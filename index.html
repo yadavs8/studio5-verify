@@ -79,14 +79,6 @@
       font-weight: 700;
       letter-spacing: 2px;
       color: var(--gold-light);
-      margin-bottom: 4px;
-    }
-    .brand-sub {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: var(--text-muted);
       margin-bottom: 18px;
     }
     .badge {
@@ -217,7 +209,6 @@
       <span>5</span>
     </div>
     <h1 class="brand-title">STUDIO 5 INTERIORS</h1>
-    <div class="brand-sub">Modular Kitchen &amp; Millwork Division</div>
 
     <div class="badge">
       <svg viewBox="0 0 24 24">
@@ -254,13 +245,13 @@
       const BRANCHES = {
         "0": {
           name: "STUDIO5 INTERIORS PRIVATE LIMITED",
-          address: "262/68, Opp Govt Girl School, Sector 17 C, Sukhrali, Gurugram - 122001, Haryana",
+          address: "Khewat No. 210//20, Kila No. 2, Village Nainwal, Post Office Manesar, District Gurgaon, Haryana - 122051",
           gstin: "06ABICS6962P1ZG",
           phone: "+91-9810866600"
         },
         "1": {
           name: "STUDIO5 INTERIORS PRIVATE LIMITED",
-          address: "Khewat No. 210//20, Kila No. 2, Village Nainwal, Post Office Manesar, Gurugram - 122051, Haryana",
+          address: "Khewat No. 210//20, Kila No. 2, Village Nainwal, Post Office Manesar, District Gurgaon, Haryana - 122051",
           gstin: "06ABICS6962P1ZG",
           phone: "+91-9810866600"
         },
@@ -282,8 +273,8 @@
       const totalNo = params.get("t") || params.get("total");
       const shippedDate = params.get("d") || params.get("date");
       const challan = params.get("ch");
-      const coKey = params.get("co") || "0";
-      const branch = BRANCHES[coKey] || BRANCHES["0"];
+      const coKey = params.get("co") || "1";
+      const branch = BRANCHES[coKey] || BRANCHES["1"];
 
       function esc(val) {
         return String(val || "")
