@@ -6,7 +6,7 @@
   <title>Authentic Product Verification | Studio 5 Interiors</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0d0f12;
@@ -36,11 +36,11 @@
     }
     .container {
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 32px 24px;
+      padding: 28px 22px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 40px rgba(212, 175, 55, 0.08);
       text-align: center;
       position: relative;
@@ -59,23 +59,23 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 54px;
-      height: 54px;
+      width: 52px;
+      height: 52px;
       background: linear-gradient(135deg, #1f242d, #0d0f12);
       border: 1.5px solid var(--gold);
       border-radius: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
     }
     .brand-logo span {
       font-family: 'Cinzel', serif;
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 900;
       color: var(--gold-light);
     }
     .brand-title {
       font-family: 'Cinzel', serif;
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 700;
       letter-spacing: 2px;
       color: var(--gold-light);
@@ -84,10 +84,10 @@
     .brand-sub {
       font-size: 11px;
       font-weight: 600;
-      letter-spacing: 3px;
+      letter-spacing: 2.5px;
       text-transform: uppercase;
       color: var(--text-muted);
-      margin-bottom: 24px;
+      margin-bottom: 18px;
     }
     .badge {
       display: inline-flex;
@@ -96,61 +96,116 @@
       background: rgba(34, 197, 94, 0.12);
       border: 1px solid rgba(34, 197, 94, 0.4);
       color: #4ade80;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
-      padding: 8px 16px;
+      padding: 7px 15px;
       border-radius: 50px;
-      margin-bottom: 24px;
-      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+      letter-spacing: 0.4px;
     }
     .badge svg {
-      width: 18px;
-      height: 18px;
+      width: 17px;
+      height: 17px;
       fill: currentColor;
+    }
+    .count-banner {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.05));
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+    }
+    .count-label {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .count-main {
+      font-size: 19px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 2px;
+    }
+    .ship-pill {
+      text-align: right;
+    }
+    .ship-date {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-top: 2px;
     }
     .details-box {
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 14px;
-      padding: 16px 20px;
+      padding: 10px 16px;
       text-align: left;
-      margin-bottom: 24px;
+      margin-bottom: 16px;
     }
     .detail-row {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      padding: 10px 0;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 9px 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
     .detail-row:last-child {
       border-bottom: none;
     }
     .label {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--text-muted);
       text-transform: uppercase;
-      letter-spacing: 1px;
+      letter-spacing: 0.9px;
       font-weight: 600;
+      flex-shrink: 0;
+      padding-top: 2px;
     }
     .value {
-      font-size: 14px;
+      font-size: 13.5px;
       color: #fff;
       font-weight: 700;
+      text-align: right;
+      word-break: break-word;
     }
     .value-highlight {
       color: var(--gold-light);
       font-weight: 800;
     }
+    .company-box {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: left;
+      margin-bottom: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .company-box strong {
+      color: #f8fafc;
+      font-size: 12.5px;
+      display: block;
+      margin-bottom: 2px;
+    }
     .footer-note {
       font-size: 11px;
       color: var(--text-muted);
-      line-height: 1.6;
+      line-height: 1.55;
     }
     .footer-copyright {
-      margin-top: 14px;
+      margin-top: 12px;
       font-size: 10px;
-      color: #555;
+      color: #64748b;
       letter-spacing: 1px;
       text-transform: uppercase;
     }
@@ -161,8 +216,8 @@
     <div class="brand-logo">
       <span>5</span>
     </div>
-    <h1 class="brand-title">STUDIO 5</h1>
-    <div class="brand-sub">Interiors & Contracting</div>
+    <h1 class="brand-title">STUDIO 5 INTERIORS</h1>
+    <div class="brand-sub">Modular Kitchen &amp; Millwork Division</div>
 
     <div class="badge">
       <svg viewBox="0 0 24 24">
@@ -171,35 +226,129 @@
       Authentic Studio 5 Product
     </div>
 
-    <div class="details-box">
-      <div class="detail-row">
-        <span class="label">Article</span>
-        <span class="value value-highlight">Melia Wardrobe</span>
+    <div id="count-banner" class="count-banner" style="display:none;">
+      <div>
+        <div class="count-label">Dispatch Sequence</div>
+        <div class="count-main" id="val-count">Board 1 of 140</div>
       </div>
-      <div class="detail-row">
-        <span class="label">Piece / Unit</span>
-        <span class="value">Unit 1</span>
-      </div>
-      <div class="detail-row">
-        <span class="label">Collection</span>
-        <span class="value">DSS Melia Series</span>
-      </div>
-      <div class="detail-row">
-        <span class="label">Craftsmanship</span>
-        <span class="value">Bespoke Handcrafted</span>
-      </div>
-      <div class="detail-row">
-        <span class="label">Authenticity</span>
-        <span class="value" style="color: #4ade80;">100% Genuine</span>
+      <div class="ship-pill">
+        <div class="count-label">Shipped On</div>
+        <div class="ship-date" id="val-shipped">-</div>
       </div>
     </div>
 
+    <div class="details-box" id="details-box"></div>
+
+    <div class="company-box" id="company-box"></div>
+
     <p class="footer-note">
-      This piece is certified authentic and crafted under the architectural contracting standards of Studio 5 Interiors Pvt Ltd.
+      This piece is factory-manufactured, quality-inspected, and certified authentic under the architectural standards of Studio5 Interiors Private Limited.
     </p>
     <div class="footer-copyright">
-      &copy; 2026 Studio 5 Interiors. All rights reserved.
+      &copy; 2026 Studio5 Interiors Private Limited. All rights reserved.
     </div>
   </div>
+
+  <script>
+    (function () {
+      const BRANCHES = {
+        "0": {
+          name: "STUDIO5 INTERIORS PRIVATE LIMITED",
+          address: "262/68, Opp Govt Girl School, Sector 17 C, Sukhrali, Gurugram - 122001, Haryana",
+          gstin: "06ABICS6962P1ZG",
+          phone: "+91-9810866600"
+        },
+        "1": {
+          name: "STUDIO5 INTERIORS PRIVATE LIMITED",
+          address: "Khewat No. 210//20, Kila No. 2, Village Nainwal, Post Office Manesar, Gurugram - 122051, Haryana",
+          gstin: "06ABICS6962P1ZG",
+          phone: "+91-9810866600"
+        },
+        "2": {
+          name: "STUDIO5 INTERIORS PRIVATE LIMITED",
+          address: "No. 119, 1st Floor, Vardhman Grand Market, Sector-3, Dwarka, New Delhi - 110078",
+          gstin: "07ABICS6962P1ZE",
+          phone: "+91-9810866600"
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("i") || params.get("id");
+      const site = params.get("s") || params.get("site");
+      const part = params.get("p") || params.get("part");
+      const sizeRaw = params.get("z") || params.get("size");
+      const material = params.get("m") || params.get("mat");
+      const unitNo = params.get("n") || params.get("unit");
+      const totalNo = params.get("t") || params.get("total");
+      const shippedDate = params.get("d") || params.get("date");
+      const challan = params.get("ch");
+      const coKey = params.get("co") || "0";
+      const branch = BRANCHES[coKey] || BRANCHES["0"];
+
+      function esc(val) {
+        return String(val || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function formatSize(raw) {
+        if (!raw) return "";
+        const parts = raw.split("x");
+        if (parts.length === 3) {
+          return parts[0] + " x " + parts[1] + " mm (" + parts[2] + " mm thick)";
+        }
+        if (parts.length === 2) {
+          return parts[0] + " x " + parts[1] + " mm";
+        }
+        return raw;
+      }
+
+      const detailsBox = document.getElementById("details-box");
+      const countBanner = document.getElementById("count-banner");
+      const companyBox = document.getElementById("company-box");
+
+      // If dynamic board parameters are present, render the full Board Passport
+      if (site || sizeRaw || material || id) {
+        if (unitNo && totalNo) {
+          countBanner.style.display = "flex";
+          document.getElementById("val-count").textContent = "Board " + unitNo + " of " + totalNo;
+          document.getElementById("val-shipped").textContent = shippedDate || "Verified";
+        }
+
+        const rows = [
+          site ? { label: "Site / Project", value: site, highlight: true } : null,
+          part ? { label: "Description / Part", value: part } : null,
+          sizeRaw ? { label: "Board Size", value: formatSize(sizeRaw) } : null,
+          material ? { label: "Material", value: material } : null,
+          (unitNo && totalNo) ? { label: "Piece Count", value: "Board " + unitNo + " out of " + totalNo } : null,
+          shippedDate ? { label: "Shipped Date", value: shippedDate } : null,
+          challan ? { label: "Challan Ref", value: challan } : null,
+          id ? { label: "Serial ID", value: id } : null,
+          { label: "Authenticity", value: "100% Genuine", green: true }
+        ].filter(Boolean);
+
+        detailsBox.innerHTML = rows.map(function (r) {
+          const cls = r.highlight ? "value value-highlight" : "value";
+          const style = r.green ? ' style="color:#4ade80;"' : "";
+          return '<div class="detail-row"><span class="label">' + esc(r.label) + '</span><span class="' + cls + '"' + style + '>' + esc(r.value) + '</span></div>';
+        }).join("");
+      } else {
+        // Legacy fallback when opened with no query string
+        detailsBox.innerHTML =
+          '<div class="detail-row"><span class="label">Article</span><span class="value value-highlight">Melia Wardrobe</span></div>' +
+          '<div class="detail-row"><span class="label">Piece / Unit</span><span class="value">Unit 1</span></div>' +
+          '<div class="detail-row"><span class="label">Collection</span><span class="value">DSS Melia Series</span></div>' +
+          '<div class="detail-row"><span class="label">Craftsmanship</span><span class="value">Bespoke Handcrafted</span></div>' +
+          '<div class="detail-row"><span class="label">Authenticity</span><span class="value" style="color:#4ade80;">100% Genuine</span></div>';
+      }
+
+      companyBox.innerHTML =
+        '<strong>' + esc(branch.name) + '</strong>' +
+        '<div>' + esc(branch.address) + '</div>' +
+        '<div style="margin-top:4px; color:#cbd5e1;">Phone: ' + esc(branch.phone) + ' &bull; GSTIN: ' + esc(branch.gstin) + '</div>';
+    })();
+  </script>
 </body>
 </html>
